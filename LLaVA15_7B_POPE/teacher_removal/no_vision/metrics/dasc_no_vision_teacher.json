@@ -1,0 +1,16 @@
+{
+  "Method": "DASC No Vision Teacher",
+  "N": 9000,
+  "Accuracy (%)": 86.06666666666666,
+  "Precision (%)": 86.34124496193462,
+  "Recall (%)": 85.6888888888889,
+  "F1 (%)": 86.01383002453716,
+  "TNR (%)": 86.44444444444444,
+  "Yes rate (%)": 49.62222222222222,
+  "TP": 3856,
+  "TN": 3890,
+  "FP": 610,
+  "FN": 644,
+  "Evaluation seconds (this invocation)": 3290.0601092150027,
+  "signature": "951fcc744fbf079875df50f34d20e73d78d03936eee3989f70dae4074fef8b8e"
+}
