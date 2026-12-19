@@ -1,0 +1,2 @@
+Method,N,Accuracy (%),Precision (%),Recall (%),F1 (%),TNR (%),Yes rate (%),TP,TN,FP,FN,Pair accuracy (%),Evaluation seconds (this invocation)
+DASC without text teacher,1000,76.9,95.90443686006826,56.2,70.87011349306431,97.6,29.299999999999997,281,488,12,219,54.400000000000006,927.5256889942102

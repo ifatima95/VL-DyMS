@@ -1,0 +1,2 @@
+Method,N,Accuracy (%),Precision (%),Recall (%),F1 (%),TNR (%),Yes rate (%),TP,TN,FP,FN,Pair accuracy (%),Evaluation seconds (this invocation)
+DASC without vision teacher,1000,81.69999999999999,77.66143106457243,89.0,82.94501397949674,74.4,57.3,445,372,128,55,63.800000000000004,692.474295347929

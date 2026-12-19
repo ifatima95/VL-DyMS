@@ -1,0 +1,4 @@
+Method,Split,N,Accuracy (%),Precision (%),Recall (%),F1 (%),TNR (%),Yes rate (%),TP,TN,FP,FN,Pair accuracy (%),Improved vs baseline,Worsened vs baseline
+Baseline,test (normal + counterfactual),1000,79.4,72.20543806646525,95.6,82.27194492254732,63.2,66.2,478,316,184,22,59.199999999999996,0,0
+DASC (raw),test (normal + counterfactual),1000,81.3,93.35180055401662,67.4,78.28106852497096,95.2,36.1,337,476,24,163,63.0,160,141
+DASC + baseline recovery,test (normal + counterfactual),1000,95.39999999999999,95.2191235059761,95.6,95.40918163672654,95.2,50.2,478,476,24,22,90.8,160,0

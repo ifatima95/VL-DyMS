@@ -1,0 +1,16 @@
+{
+  "Method": "Vision only",
+  "N": 1000,
+  "Accuracy (%)": 49.5,
+  "Precision (%)": 49.746192893401016,
+  "Recall (%)": 98.0,
+  "F1 (%)": 65.993265993266,
+  "TNR (%)": 1.0,
+  "Yes rate (%)": 98.5,
+  "TP": 490,
+  "TN": 5,
+  "FP": 495,
+  "FN": 10,
+  "Pair accuracy (%)": 0.4,
+  "Evaluation seconds (this invocation)": 689.1472776820883
+}

@@ -1,0 +1,16 @@
+{
+  "Method": "DASC",
+  "N": 1000,
+  "Accuracy (%)": 81.3,
+  "Precision (%)": 93.35180055401662,
+  "Recall (%)": 67.4,
+  "F1 (%)": 78.28106852497096,
+  "TNR (%)": 95.2,
+  "Yes rate (%)": 36.1,
+  "TP": 337,
+  "TN": 476,
+  "FP": 24,
+  "FN": 163,
+  "Pair accuracy (%)": 63.0,
+  "Evaluation seconds (this invocation)": 717.0977581888437
+}

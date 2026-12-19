@@ -1,0 +1,16 @@
+{
+  "Method": "Text only",
+  "N": 1000,
+  "Accuracy (%)": 50.0,
+  "Precision (%)": 50.0,
+  "Recall (%)": 100.0,
+  "F1 (%)": 66.66666666666667,
+  "TNR (%)": 0.0,
+  "Yes rate (%)": 100.0,
+  "TP": 500,
+  "TN": 0,
+  "FP": 500,
+  "FN": 0,
+  "Pair accuracy (%)": 0.0,
+  "Evaluation seconds (this invocation)": 167.97572890110314
+}
