@@ -1,0 +1,16 @@
+{
+  "Method": "Text only",
+  "N": 9000,
+  "Accuracy (%)": 50.0,
+  "Precision (%)": 50.0,
+  "Recall (%)": 100.0,
+  "F1 (%)": 66.66666666666667,
+  "TNR (%)": 0.0,
+  "Yes rate (%)": 100.0,
+  "TP": 4500,
+  "TN": 0,
+  "FP": 4500,
+  "FN": 0,
+  "Evaluation seconds (this invocation)": 49.54857322499993,
+  "signature": "c64437cca73e2de6a347114798063b29d116bf20aecf26624cbbfdd59caab577"
+}

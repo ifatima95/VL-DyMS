@@ -1,0 +1,16 @@
+{
+  "Method": "LoRA + Answer loss",
+  "N": 9000,
+  "Accuracy (%)": 84.56666666666666,
+  "Precision (%)": 80.66232998225902,
+  "Recall (%)": 90.93333333333334,
+  "F1 (%)": 85.49044186775306,
+  "TNR (%)": 78.2,
+  "Yes rate (%)": 56.36666666666667,
+  "TP": 4092,
+  "TN": 3519,
+  "FP": 981,
+  "FN": 408,
+  "Evaluation seconds (this invocation)": 7901.034245226001,
+  "signature": "c64437cca73e2de6a347114798063b29d116bf20aecf26624cbbfdd59caab577"
+}
