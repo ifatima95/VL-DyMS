@@ -1,0 +1,16 @@
+{
+  "Method": "LoRA + Answer loss",
+  "N": 1000,
+  "Accuracy (%)": 81.8,
+  "Precision (%)": 73.87387387387388,
+  "Recall (%)": 98.4,
+  "F1 (%)": 84.39108061749572,
+  "TNR (%)": 65.2,
+  "Yes rate (%)": 66.60000000000001,
+  "TP": 492,
+  "TN": 326,
+  "FP": 174,
+  "FN": 8,
+  "Pair accuracy (%)": 64.0,
+  "Evaluation seconds (this invocation)": 311.39163548871875
+}

@@ -1,0 +1,8 @@
+{
+  "Method": "Baseline",
+  "N": 12578,
+  "Accuracy (%)": 59.532517093337574,
+  "Exact accuracy (%)": 59.532517093337574,
+  "Evaluation seconds (this invocation)": 19704.896055045,
+  "signature": "94d84cb379662632303e50e34e54a6621a713f6889349698c843e1d6c9e9f8e4"
+}

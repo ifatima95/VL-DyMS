@@ -1,0 +1,16 @@
+{
+  "Method": "Fixed weight KD",
+  "N": 1000,
+  "Accuracy (%)": 74.6,
+  "Precision (%)": 67.1309192200557,
+  "Recall (%)": 96.39999999999999,
+  "F1 (%)": 79.14614121510672,
+  "TNR (%)": 52.8,
+  "Yes rate (%)": 71.8,
+  "TP": 482,
+  "TN": 264,
+  "FP": 236,
+  "FN": 18,
+  "Pair accuracy (%)": 50.0,
+  "Evaluation seconds (this invocation)": 313.2853672616184
+}

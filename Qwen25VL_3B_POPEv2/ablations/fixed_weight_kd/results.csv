@@ -1,0 +1,2 @@
+Method,N,Accuracy (%),Precision (%),Recall (%),F1 (%),TNR (%),Yes rate (%),TP,TN,FP,FN,Pair accuracy (%),Evaluation seconds (this invocation)
+Fixed weight KD,1000,74.6,67.1309192200557,96.39999999999999,79.14614121510672,52.8,71.8,482,264,236,18,50.0,313.2853672616184

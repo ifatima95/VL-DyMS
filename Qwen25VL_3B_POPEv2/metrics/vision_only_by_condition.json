@@ -1,0 +1,30 @@
+[
+  {
+    "condition": "counterfactual",
+    "N": 500,
+    "Accuracy (%)": 2.1999999999999997,
+    "Precision (%)": 0.0,
+    "Recall (%)": 0.0,
+    "F1 (%)": 0.0,
+    "TNR (%)": 2.2,
+    "Yes rate (%)": 97.8,
+    "TP": 0,
+    "TN": 11,
+    "FP": 489,
+    "FN": 0
+  },
+  {
+    "condition": "normal",
+    "N": 500,
+    "Accuracy (%)": 93.2,
+    "Precision (%)": 100.0,
+    "Recall (%)": 93.2,
+    "F1 (%)": 96.48033126293997,
+    "TNR (%)": 0.0,
+    "Yes rate (%)": 93.2,
+    "TP": 466,
+    "TN": 0,
+    "FP": 0,
+    "FN": 34
+  }
+]

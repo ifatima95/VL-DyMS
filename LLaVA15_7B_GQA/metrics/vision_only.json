@@ -1,0 +1,8 @@
+{
+  "Method": "Vision only",
+  "N": 12578,
+  "Accuracy (%)": 0.278263634918111,
+  "Exact accuracy (%)": 0.278263634918111,
+  "Evaluation seconds (this invocation)": 767.6634316409982,
+  "signature": "94d84cb379662632303e50e34e54a6621a713f6889349698c843e1d6c9e9f8e4"
+}
