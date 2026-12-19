@@ -1,0 +1,8 @@
+{
+  "Method": "Fixed weight KD",
+  "N": 12578,
+  "Accuracy (%)": 58.25250437271426,
+  "Exact accuracy (%)": 58.25250437271426,
+  "Evaluation seconds (this invocation)": 9226.493112423006,
+  "signature": "110aa12e74ad4c542dd5aca2689998513c6e9db67448743abe0c45b86bd55de1"
+}
