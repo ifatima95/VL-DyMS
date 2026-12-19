@@ -1,0 +1,2 @@
+Method,N,Accuracy (%),Exact accuracy (%),Evaluation seconds (this invocation)
+Fixed weight KD,12578,58.25250437271426,58.25250437271426,9226.493112423006
