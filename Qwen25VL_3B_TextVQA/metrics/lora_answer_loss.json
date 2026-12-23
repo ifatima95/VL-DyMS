@@ -1,0 +1,7 @@
+{
+  "Method": "LoRA + Answer loss",
+  "N": 5000,
+  "Accuracy (%)": 81.426,
+  "Evaluation seconds (this invocation)": 7587.510303814997,
+  "signature": "3fb719d6252c8cf0e7db50eccba689776b2f912922cdcae49127fbd7c7b87115"
+}
