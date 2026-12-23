@@ -1,0 +1,4 @@
+Method,N,Accuracy (%),Improved vs baseline,Worsened vs baseline
+Baseline,5000,48.053999999999995,0,0
+DASC (raw),5000,50.96400000000001,548,359
+DASC + baseline recovery (oracle),5000,56.74799999999999,548,0
