@@ -1,0 +1,16 @@
+[
+  {
+    "difficulty": "complex",
+    "N": 15598,
+    "Accuracy (%)": 62.988844723682526,
+    "RMSE (parsed predictions)": 1.2956375856812457,
+    "Unparsed (%)": 0.0
+  },
+  {
+    "difficulty": "simple",
+    "N": 22991,
+    "Accuracy (%)": 70.95385150711148,
+    "RMSE (parsed predictions)": 996.4864517553835,
+    "Unparsed (%)": 0.0
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "Method": "Fixed weight KD",
+  "N": 38589,
+  "Accuracy (%)": 67.73432843556454,
+  "RMSE (parsed predictions)": 769.1637639160979,
+  "Unparsed (%)": 0.0,
+  "Evaluation seconds (this invocation)": 39655.511466284006,
+  "signature": "0eafac977321d54180dfe86f2a3f3f89bd275fd82dc253c7893c12b6e5968c84"
+}

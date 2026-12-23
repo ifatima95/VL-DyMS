@@ -1,0 +1,9 @@
+{
+  "Method": "Text only",
+  "N": 38589,
+  "Accuracy (%)": 36.50522169530177,
+  "RMSE (parsed predictions)": 190.5034109954785,
+  "Unparsed (%)": 0.002591412060431729,
+  "Evaluation seconds (this invocation)": 5104.975010930997,
+  "signature": "0eafac977321d54180dfe86f2a3f3f89bd275fd82dc253c7893c12b6e5968c84"
+}

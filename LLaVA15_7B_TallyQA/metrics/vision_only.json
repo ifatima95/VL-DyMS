@@ -1,0 +1,9 @@
+{
+  "Method": "Vision only",
+  "N": 38589,
+  "Accuracy (%)": 49.06320454015393,
+  "RMSE (parsed predictions)": 1.6978445117327348,
+  "Unparsed (%)": 1.3786312161496799,
+  "Evaluation seconds (this invocation)": 19874.035106315998,
+  "signature": "0eafac977321d54180dfe86f2a3f3f89bd275fd82dc253c7893c12b6e5968c84"
+}
