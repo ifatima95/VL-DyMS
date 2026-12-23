@@ -1,0 +1,16 @@
+{
+  "Method": "Vision only",
+  "N": 9000,
+  "Accuracy (%)": 50.0,
+  "Precision (%)": 50.0,
+  "Recall (%)": 93.8,
+  "F1 (%)": 65.22948539638386,
+  "TNR (%)": 6.2,
+  "Yes rate (%)": 93.8,
+  "TP": 4221,
+  "TN": 279,
+  "FP": 4221,
+  "FN": 279,
+  "Evaluation seconds (this invocation)": 247.08530059700024,
+  "signature": "5c8863cb33abfc385244e2851e24a4d67ccfeebb46fe185c3aa7fd4032a600ba"
+}

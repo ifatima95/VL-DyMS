@@ -1,0 +1,16 @@
+{
+  "Method": "Baseline",
+  "N": 9000,
+  "Accuracy (%)": 87.56666666666668,
+  "Precision (%)": 95.92502037489812,
+  "Recall (%)": 78.46666666666667,
+  "F1 (%)": 86.3219655298863,
+  "TNR (%)": 96.66666666666667,
+  "Yes rate (%)": 40.9,
+  "TP": 3531,
+  "TN": 4350,
+  "FP": 150,
+  "FN": 969,
+  "Evaluation seconds (this invocation)": 2606.998035922,
+  "signature": "5c8863cb33abfc385244e2851e24a4d67ccfeebb46fe185c3aa7fd4032a600ba"
+}
