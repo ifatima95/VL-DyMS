@@ -1,0 +1,8 @@
+{
+  "Method": "Text only",
+  "N": 38589,
+  "Accuracy (%)": 16.999663116432142,
+  "RMSE (parsed predictions)": 2.1520621818162193,
+  "Unparsed (%)": 0.0,
+  "Evaluation seconds (this invocation)": 0.22759451399906538
+}

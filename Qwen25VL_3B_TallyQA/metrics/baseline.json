@@ -1,0 +1,8 @@
+{
+  "Method": "Baseline",
+  "N": 38589,
+  "Accuracy (%)": 76.44406437067558,
+  "RMSE (parsed predictions)": 1.0658438999459825,
+  "Unparsed (%)": 0.0,
+  "Evaluation seconds (this invocation)": 0.22623465200013015
+}

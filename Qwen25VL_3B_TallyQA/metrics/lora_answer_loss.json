@@ -1,0 +1,8 @@
+{
+  "Method": "LoRA + Answer loss",
+  "N": 38589,
+  "Accuracy (%)": 76.93902407421804,
+  "RMSE (parsed predictions)": 0.984025929790938,
+  "Unparsed (%)": 0.0,
+  "Evaluation seconds (this invocation)": 0.2219035470043309
+}

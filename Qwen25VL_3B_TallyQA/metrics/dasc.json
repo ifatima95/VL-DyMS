@@ -1,0 +1,8 @@
+{
+  "Method": "DASC",
+  "N": 38589,
+  "Accuracy (%)": 75.82212547617196,
+  "RMSE (parsed predictions)": 1.0415703264682319,
+  "Unparsed (%)": 0.0,
+  "Evaluation seconds (this invocation)": 0.2271053199947346
+}
